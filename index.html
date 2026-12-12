@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff3f6"><title>Наша маленькая история ♡</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="petals" aria-hidden="true">✿　♡　✧　❀　♡　✿</div>
+<main id="locked" class="lock-wrap">
+  <div class="lock-card">
+    <div class="flower">🌷</div><p class="eyebrow">маленький уголок только для нас</p>
+    <h1>Наша маленькая<br><em>история</em></h1>
+    <p class="subtitle">Здесь бережно собраны наши сообщения,<br>даты и маленькие моменты.</p>
+    <form id="unlock-form"><label for="password">Пароль от нашего альбома</label><input id="password" type="password" autocomplete="current-password" placeholder="Введи пароль" required><button class="primary">Открыть воспоминания ♡</button><p id="login-error" class="error" role="status"></p></form>
+    <p class="tiny">Содержимое архива зашифровано. Без пароля сообщения не читаются.</p>
+  </div>
+</main>
+<main id="app" class="app hidden">
+  <header class="hero"><div class="hero-flower">✿</div><p class="eyebrow">для Любушки · с теплом</p><h1>Наша маленькая<br><em>история</em></h1><p class="subtitle">Не идеальная, зато настоящая. И вся — из маленьких моментов. ♡</p><div class="stats"><span><b id="count">—</b><small>сообщений</small></span><i></i><span><b id="range">—</b><small>наша история</small></span></div></header>
+  <nav class="tabs"><button class="tab active" data-tab="messages">Переписка</button><button class="tab" data-tab="dates">По датам</button><button class="tab" data-tab="favorites">С сердечком</button></nav>
+  <section class="toolbar"><input id="search" type="search" placeholder="Найти слово или фразу…"><input id="day" type="date" aria-label="Выбрать дату"><select id="topic" aria-label="Фильтр по теме"><option value="all">Все темы</option><option value="romance">Романтика</option><option value="plans">Планы и встречи</option><option value="support">Поддержка и забота</option><option value="daily">Повседневное</option></select><button id="clear" class="soft">Сбросить</button></section>
+  <div id="day-label" class="day-label"></div><section id="feed" class="feed" aria-live="polite"></section><div class="load-row"><button id="more" class="soft">Показать ещё</button></div>
+  <footer>Собрано с любовью, чтобы можно было возвращаться к хорошему. ♡</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
